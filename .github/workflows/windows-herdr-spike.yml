@@ -430,6 +430,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: windows-herdr-spike-${{ github.run_id }}
+          retention-days: 7
           path: |
             ${{ runner.temp }}/windows-herdr-measurement.md
             ${{ runner.temp }}/windows-herdr-details.log

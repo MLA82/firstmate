@@ -118,6 +118,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: fm-test-timing-${{ matrix.lane }}
+          retention-days: 7
           path: ${{ runner.temp }}/fm-test/fm-test-timing-${{ matrix.lane }}.json
           if-no-files-found: warn
 
@@ -175,6 +176,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: fm-test-timing-${{ matrix.lane }}
+          retention-days: 7
           path: ${{ runner.temp }}/fm-test/fm-test-timing-${{ matrix.lane }}.json
           if-no-files-found: warn
 
@@ -213,5 +215,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: fm-test-timing-aggregate
+          retention-days: 7
           path: ${{ runner.temp }}/fm-test/fm-test-timing-aggregate.json
           if-no-files-found: warn
